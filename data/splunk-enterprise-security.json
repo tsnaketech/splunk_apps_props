@@ -21,7 +21,7 @@
           "name": "Splunk LLC",
           "redirectTo": "splunk"
         },
-        "description": "Splunk Enterprise Security (ES) solves a wide range of security analytics and operations use cases including continuous security monitoring, advanced threat detection, compliance, incident investigation, forensics and incident response. Splunk ES delivers an end-to-end view of organizations\u2019 security postures with flexible investigations, unmatched performance, and the most flexible deployment options offered in the cloud, on-premises or hybrid deployment models. Splunk ES enables you to: \n\n- Conquer alert fatigue with high-fidelity Risk-Based Alerting.\n- Bring visibility across your hybrid environment with multicloud security monitoring.\n- Conduct flexible investigations for effective threat hunting across security, IT and DevOps data sources.\n\nSplunk ES is a premium security solution requiring a paid license.",
+        "description": "Splunk Enterprise Security (ES) solves a wide range of security analytics and operations use cases including continuous security monitoring, advanced threat detection, compliance, incident investigation, forensics and incident response. Splunk ES delivers an end-to-end view of organizations\u2019 security postures with flexible investigations, unmatched performance, and the most flexible deployment options offered in the cloud, on-premises or hybrid deployment models. Splunk ES enables you to:\n\n- Conquer alert fatigue with high-fidelity Risk-Based Alerting.\n- Bring visibility across your hybrid environment with multicloud security monitoring.\n- Conduct flexible investigations for effective threat hunting across security, IT and DevOps data sources.\n\nSplunk ES is a premium security solution requiring a paid license.\n\nNotice for CMP customers upgrading to Splunk Enterprise Security 8.8: ES 8.8 applies a default 90-day retention policy to closed investigations that have not been updated for more than 90 days. When the policy runs, those investigations are archived and removed from the Analyst Queue. To retain investigations longer than 90 days, review and change the investigation retention settings before upgrading. Archived investigations are stored in the kvcollection_retention_archive index and are subject to that index\u2019s retention settings. See Upgrade Splunk Enterprise Security for details, including how to restore archived investigations.",
         "documentation": "[Release Notes](https://help.splunk.com/en/splunk-enterprise-security-8/release-notes-and-resources/8.2/splunk-enterprise-security-release-notes/release-notes-for-splunk-enterprise-security)\n[Splunk Enterprise Security Documentation](https://help.splunk.com/en/splunk-enterprise-security-8/install/8.2/)",
         "downloadCount": 0,
         "icon": "https://cdn.splunkbase.splunk.com/media/public/icons/71ca16cc-d67b-11f1-ab03-7235843d4f1b.png",
@@ -31,7 +31,7 @@
         "isDirectoryListing": false,
         "isSoarCertified": false,
         "isSplunkBuilt": true,
-        "installation": "https://help.splunk.com/en/splunk-enterprise-security-8/install/8.3/introduction/deploy-and-upgrade-splunk-enterprise-security\n\nPlease validate compatibility before installation and upgrade. https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/compatibility-matrix/splunk-products-version-compatibility/splunk-products-version-compatibility-matrix",
+        "installation": "[https://help.splunk.com/en/splunk-enterprise-security-8/install/8.3/introduction/deploy-and-upgrade-splunk-enterprise-security](https://help.splunk.com/en/splunk-enterprise-security-8/install/8.3/introduction/deploy-and-upgrade-splunk-enterprise-security)\n\nPlease validate compatibility before installation and upgrade. [https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/compatibility-matrix/splunk-products-version-compatibility/splunk-products-version-compatibility-matrix](https://help.splunk.com/en/splunk-enterprise/release-notes-and-updates/compatibility-matrix/splunk-products-version-compatibility/splunk-products-version-compatibility-matrix)",
         "license": {
           "canonicalName": "Splunk General Terms",
           "displayName": "Splunk General Terms",
@@ -1677,8 +1677,8 @@
         "shortDescription": "",
         "support": "premium",
         "title": "Splunk Enterprise Security",
-        "troubleshooting": "https://help.splunk.com/en/splunk-enterprise-security-8/troubleshoot/8.2/troubleshooting/troubleshoot-script-errors-in-splunk-enterprise-security",
-        "updatedTime": "2026-11-25T16:06:20.193163Z",
+        "troubleshooting": "Notice for CMP customers upgrading to Splunk Enterprise Security 8.8: ES 8.8 applies a default 90-day retention policy to closed investigations that have not been updated for more than 90 days. When the policy runs, those investigations are archived and removed from the Analyst Queue. To retain investigations longer than 90 days, review and change the investigation retention settings before upgrading. Archived investigations are stored in the kvcollection_retention_archive index and are subject to that index's retention settings. See Upgrade Splunk Enterprise Security for details, including how to restore archived investigations.\n\n[<u>https://help.splunk.com/en/splunk-enterprise-security-8/troubleshoot/8.8/troubleshooting/troubleshoot-script-errors-in-splunk-enterprise-security</u>](https://help.splunk.com/en/splunk-enterprise-security-8/troubleshoot/8.8/troubleshooting/troubleshoot-script-errors-in-splunk-enterprise-security)",
+        "updatedTime": "2026-12-05T04:26:37.935222Z",
         "videoLink": null,
         "appType": "app",
         "scheduleRelease": null,
