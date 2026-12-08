@@ -128,6 +128,11 @@
           },
           "versionCompatibility": [
             {
+              "id": 138,
+              "status": "live",
+              "versionString": "10.8"
+            },
+            {
               "id": 137,
               "status": "live",
               "versionString": "10.7"
@@ -233,6 +238,11 @@
             },
             "versionCompatibility": [
               {
+                "id": 138,
+                "status": "live",
+                "versionString": "10.8"
+              },
+              {
                 "id": 137,
                 "status": "live",
                 "versionString": "10.7"
@@ -336,6 +346,11 @@
               ]
             },
             "versionCompatibility": [
+              {
+                "id": 138,
+                "status": "live",
+                "versionString": "10.8"
+              },
               {
                 "id": 137,
                 "status": "live",
@@ -643,6 +658,11 @@
               ]
             },
             "versionCompatibility": [
+              {
+                "id": 138,
+                "status": "live",
+                "versionString": "10.8"
+              },
               {
                 "id": 137,
                 "status": "live",
@@ -1678,7 +1698,7 @@
         "support": "premium",
         "title": "Splunk Enterprise Security",
         "troubleshooting": "Notice for CMP customers upgrading to Splunk Enterprise Security 8.8: ES 8.8 applies a default 90-day retention policy to closed investigations that have not been updated for more than 90 days. When the policy runs, those investigations are archived and removed from the Analyst Queue. To retain investigations longer than 90 days, review and change the investigation retention settings before upgrading. Archived investigations are stored in the kvcollection_retention_archive index and are subject to that index's retention settings. See Upgrade Splunk Enterprise Security for details, including how to restore archived investigations.\n\n[<u>https://help.splunk.com/en/splunk-enterprise-security-8/troubleshoot/8.8/troubleshooting/troubleshoot-script-errors-in-splunk-enterprise-security</u>](https://help.splunk.com/en/splunk-enterprise-security-8/troubleshoot/8.8/troubleshooting/troubleshoot-script-errors-in-splunk-enterprise-security)",
-        "updatedTime": "2026-12-05T04:26:37.935222Z",
+        "updatedTime": "2026-12-07T22:34:14.355722Z",
         "videoLink": null,
         "appType": "app",
         "scheduleRelease": null,
@@ -1700,7 +1720,7 @@
   "query": {
     "id": "263"
   },
-  "buildId": "IPiZ-LUnS-mttYJSNoMHx",
+  "buildId": "_Xs2LHvTJpLXPzZTslSR6",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,
