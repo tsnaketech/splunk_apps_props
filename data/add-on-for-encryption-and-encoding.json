@@ -19,6 +19,9 @@
         ],
         "cloudCompatible": true,
         "contributors": [],
+        "cpuArchitectures": [
+          "any"
+        ],
         "contactEmail": "",
         "contactNotes": "Feel free to submit issues via https://github.com/hRun/TA_cryptosuite/issues.",
         "displayAuthor": {
@@ -826,7 +829,7 @@
   "query": {
     "id": "5062"
   },
-  "buildId": "_Xs2LHvTJpLXPzZTslSR6",
+  "buildId": "cVgBWcpjON0boH8_jbqzt",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,

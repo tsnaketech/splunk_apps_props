@@ -14,6 +14,7 @@
         ],
         "cloudCompatible": false,
         "contributors": [],
+        "cpuArchitectures": null,
         "contactEmail": "yoyonet-info@gmx.net",
         "contactNotes": "",
         "displayAuthor": {
@@ -117,7 +118,7 @@
   "query": {
     "id": "6137"
   },
-  "buildId": "_Xs2LHvTJpLXPzZTslSR6",
+  "buildId": "cVgBWcpjON0boH8_jbqzt",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,
