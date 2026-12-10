@@ -63,8 +63,8 @@
         },
         "description": "Ever want to edit a lookup within Splunk with a user interface? Now you can. This app provides an Excel-like interface for editing, importing, and exporting lookup files (KV store and CSV-based).\n\nThis app also makes your lookups work in Search Head Clustered environments (edits to lookups will be propagated to other search heads).\n\nRevision history is maintained for lookups so that you can view or restore older lookups quickly in the interface.\n\nCheck out the Documentation site: \nhttps://docs.splunk.com/Documentation/LookupEditor\n\nhttps://docs.splunk.com/Documentation/LookupEditor/4.0.4/User/Whatsnew",
         "documentation": "*   [What's new](https://docs.splunk.com/Documentation/LookupEditor/4.0.4/User/Whatsnew)\n*   [Documentation Site](https://docs.splunk.com/Documentation/LookupEditor)",
-        "downloadCount": 270005,
-        "icon": "https://cdn.splunkbase.splunk.com/media/public/icons/2764a304-96f2-11f1-a003-6abc518d0c40.png",
+        "downloadCount": 270063,
+        "icon": "https://cdn.splunkbase.splunk.com/media/public/icons/255073c4-f492-11f1-9a7b-7eca3037a477.png",
         "inquiryButtonText": "Learn More",
         "inquiryUrl": null,
         "isArchived": false,
@@ -4587,7 +4587,7 @@
         "support": "splunk",
         "title": "Splunk App for Lookup File Editing",
         "troubleshooting": "",
-        "updatedTime": "2026-08-13T09:20:59.723622Z",
+        "updatedTime": "2026-12-10T12:11:04.401652Z",
         "videoLink": null,
         "appType": "app",
         "scheduleRelease": null,
@@ -4609,7 +4609,7 @@
   "query": {
     "id": "1724"
   },
-  "buildId": "cVgBWcpjON0boH8_jbqzt",
+  "buildId": "DkkxElBoL1vjDMY1Ctcly",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,
