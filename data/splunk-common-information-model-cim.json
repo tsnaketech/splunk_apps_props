@@ -26,7 +26,7 @@
         },
         "description": "The Common Information Model is a set of field names and tags which are expected to define the least common denominator of a domain of interest. It is implemented as documentation on the Splunk docs website and JSON data model files in this add-on. Use the CIM add-on when modeling data or building apps to ensure compatibility between apps, or to just take advantage of these data models to pivot and report.",
         "documentation": "[Release Notes](https://help.splunk.com/en/data-management/common-information-model/6.2/introduction/release-notes-for-the-splunk-common-information-model-add-on)\nPlease see the [Splunk Common Information Model Add-on user documentation](https://help.splunk.com/en/data-management/common-information-model/6.1/introduction/overview-of-the-splunk-common-information-model).",
-        "downloadCount": 448668,
+        "downloadCount": 448855,
         "icon": "https://cdn.splunkbase.splunk.com/media/public/icons/2400628e-f345-11f1-b962-7ab4a9bd56e1.png",
         "inquiryButtonText": "Learn More",
         "inquiryUrl": null,
@@ -147,7 +147,7 @@
           "public": null,
           "publicEverTrue": false,
           "publishedDatetime": "2026-12-08T20:22:50.994235Z",
-          "releaseNotes": "[https://help.splunk.com/en/splunk-enterprise-security-8/common-information-model/8.8/introduction/release-notes-for-the-splunk-common-information-model-add-on](https://help.splunk.com/en/splunk-enterprise-security-8/common-information-model/8.8/introduction/release-notes-for-the-splunk-common-information-model-add-on)",
+          "releaseNotes": "[https://help.splunk.com/en/splunk-enterprise-security-8/common-information-model/8.9/introduction/release-notes-for-the-splunk-common-information-model-add-on](https://help.splunk.com/en/splunk-enterprise-security-8/common-information-model/8.9/introduction/release-notes-for-the-splunk-common-information-model-add-on)",
           "sha256": "1aa078d2dd43ed8ddc053185a23fec6dc7778486ebe5e7e2a77a4fb48899e5d8",
           "size": 1135453,
           "tagsSourcetypes": {
@@ -306,7 +306,7 @@
             "public": null,
             "publicEverTrue": false,
             "publishedDatetime": "2026-12-08T20:22:50.994235Z",
-            "releaseNotes": "[https://help.splunk.com/en/splunk-enterprise-security-8/common-information-model/8.8/introduction/release-notes-for-the-splunk-common-information-model-add-on](https://help.splunk.com/en/splunk-enterprise-security-8/common-information-model/8.8/introduction/release-notes-for-the-splunk-common-information-model-add-on)",
+            "releaseNotes": "[https://help.splunk.com/en/splunk-enterprise-security-8/common-information-model/8.9/introduction/release-notes-for-the-splunk-common-information-model-add-on](https://help.splunk.com/en/splunk-enterprise-security-8/common-information-model/8.9/introduction/release-notes-for-the-splunk-common-information-model-add-on)",
             "sha256": "1aa078d2dd43ed8ddc053185a23fec6dc7778486ebe5e7e2a77a4fb48899e5d8",
             "size": 1135453,
             "tagsSourcetypes": {
@@ -4318,7 +4318,7 @@
         "support": "splunk",
         "title": "Splunk Common Information Model (CIM)",
         "troubleshooting": "",
-        "updatedTime": "2026-12-09T23:01:30.716323Z",
+        "updatedTime": "2026-12-14T22:48:11.746181Z",
         "videoLink": null,
         "appType": "addon",
         "scheduleRelease": null,
@@ -4340,7 +4340,7 @@
   "query": {
     "id": "1621"
   },
-  "buildId": "DkkxElBoL1vjDMY1Ctcly",
+  "buildId": "88CjUDpBxhA6FRsDHuee7",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,
