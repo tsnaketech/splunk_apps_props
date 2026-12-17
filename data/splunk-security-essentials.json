@@ -283,13 +283,13 @@
             "cimVersions": [
               17
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "splunk-security-essentials_383.tgz",
             "id": 41060,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "d9b638cea97e97bf20a7725fc75b4009",
             "minProductVersionStr": null,
@@ -297,8 +297,7 @@
             "path": "https://splunkbase.splunk.com/app/3435/release/3.8.3/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -381,13 +380,13 @@
             "cimVersions": [
               17
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "splunk-security-essentials_382.tar.gz",
             "id": 38024,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "a4904c8257b35a4b5215a835b4767637",
             "minProductVersionStr": null,
@@ -395,8 +394,7 @@
             "path": "https://splunkbase.splunk.com/app/3435/release/3.8.2/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -2685,7 +2683,7 @@
         "support": "splunk",
         "title": "Splunk Security Essentials",
         "troubleshooting": "",
-        "updatedTime": "2026-10-30T14:15:51.152239Z",
+        "updatedTime": "2026-12-16T13:49:01.379683Z",
         "videoLink": null,
         "appType": "app",
         "scheduleRelease": null,
@@ -2707,7 +2705,7 @@
   "query": {
     "id": "3435"
   },
-  "buildId": "2uqWW3n_mKNQ9lHgijZVU",
+  "buildId": "Y7gxkrLKBhw41g1ibw6mE",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,

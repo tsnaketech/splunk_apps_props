@@ -1010,13 +1010,13 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": true,
             "filename": "splunk-enterprise-security_841.spl",
             "id": 42396,
-            "installMethodDistributed": "assisted",
-            "installMethodSingle": "assisted",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {},
             "md5": "588e08d75dac2e1ff8fa2356671f2243",
             "minProductVersionStr": null,
@@ -1024,8 +1024,7 @@
             "path": "https://splunkbase.splunk.com/app/263/release/8.4.1/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1093,7 +1092,7 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs",
               "alert_actions"
@@ -1101,8 +1100,8 @@
             "fipsCompatibility": true,
             "filename": "splunk-enterprise-security_840.spl",
             "id": 41237,
-            "installMethodDistributed": "assisted",
-            "installMethodSingle": "assisted",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "59ed18d664ef0077147c8997699652e7",
             "minProductVersionStr": null,
@@ -1110,8 +1109,7 @@
             "path": "https://splunkbase.splunk.com/app/263/release/8.4.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1210,7 +1208,7 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs",
               "alert_actions"
@@ -1218,8 +1216,8 @@
             "fipsCompatibility": true,
             "filename": "splunk-enterprise-security_830.spl",
             "id": 40389,
-            "installMethodDistributed": "assisted",
-            "installMethodSingle": "assisted",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "9bb04811dc198606b262fedeb9884a75",
             "minProductVersionStr": null,
@@ -1227,8 +1225,7 @@
             "path": "https://splunkbase.splunk.com/app/263/release/8.3.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1327,7 +1324,7 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs",
               "alert_actions"
@@ -1335,8 +1332,8 @@
             "fipsCompatibility": false,
             "filename": "splunk-enterprise-security_823.spl",
             "id": 39942,
-            "installMethodDistributed": "assisted",
-            "installMethodSingle": "assisted",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "598f21abfebfa825dfc7ac9a073c7ed4",
             "minProductVersionStr": null,
@@ -1344,8 +1341,7 @@
             "path": "https://splunkbase.splunk.com/app/263/release/8.2.3/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1443,7 +1439,7 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs",
               "alert_actions"
@@ -1451,8 +1447,8 @@
             "fipsCompatibility": true,
             "filename": "splunk-enterprise-security_811.spl",
             "id": 38576,
-            "installMethodDistributed": "assisted",
-            "installMethodSingle": "assisted",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "9c5742a19f5b0d37a2adba76601a2139",
             "minProductVersionStr": null,
@@ -1460,8 +1456,7 @@
             "path": "https://splunkbase.splunk.com/app/263/release/8.1.1/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1534,13 +1529,13 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "splunk-enterprise-security_810.spl",
             "id": 38022,
-            "installMethodDistributed": "assisted",
-            "installMethodSingle": "assisted",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "087ccf04a19795c144696f3134bf8c10",
             "minProductVersionStr": null,
@@ -1548,8 +1543,7 @@
             "path": "https://splunkbase.splunk.com/app/263/release/8.1.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1582,13 +1576,13 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "splunk-enterprise-security_8040.spl",
             "id": 37594,
-            "installMethodDistributed": "assisted",
-            "installMethodSingle": "assisted",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "333e177ca9af9e1172345f3770744ff2",
             "minProductVersionStr": null,
@@ -1596,8 +1590,7 @@
             "path": "https://splunkbase.splunk.com/app/263/release/8.0.40/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1635,13 +1628,13 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "splunk-enterprise-security_8031.spl",
             "id": 37500,
-            "installMethodDistributed": "assisted",
-            "installMethodSingle": "assisted",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "7d0a8ce11b604485a07aad4f129d0eab",
             "minProductVersionStr": null,
@@ -1649,8 +1642,7 @@
             "path": "https://splunkbase.splunk.com/app/263/release/8.0.31/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1688,13 +1680,13 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "splunk-enterprise-security_803.spl",
             "id": 37093,
-            "installMethodDistributed": "assisted",
-            "installMethodSingle": "assisted",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "0f791e25a33e32eb7a43d20dee943d2a",
             "minProductVersionStr": null,
@@ -1702,8 +1694,7 @@
             "path": "https://splunkbase.splunk.com/app/263/release/8.0.3/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1741,13 +1732,13 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "splunk-enterprise-security_802.spl",
             "id": 36251,
-            "installMethodDistributed": "assisted",
-            "installMethodSingle": "assisted",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "9dd96c61f508c67d1fafb7f19632e10d",
             "minProductVersionStr": null,
@@ -1755,8 +1746,7 @@
             "path": "https://splunkbase.splunk.com/app/263/release/8.0.2/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1800,7 +1790,7 @@
         "support": "premium",
         "title": "Splunk Enterprise Security",
         "troubleshooting": "Notice for CMP customers upgrading to Splunk Enterprise Security 8.8: ES 8.8 applies a default 90-day retention policy to closed investigations that have not been updated for more than 90 days. When the policy runs, those investigations are archived and removed from the Analyst Queue. To retain investigations longer than 90 days, review and change the investigation retention settings before upgrading. Archived investigations are stored in the kvcollection_retention_archive index and are subject to that index's retention settings. See Upgrade Splunk Enterprise Security for details, including how to restore archived investigations.\n\n[<u>https://help.splunk.com/en/splunk-enterprise-security-8/troubleshoot/8.8/troubleshooting/troubleshoot-script-errors-in-splunk-enterprise-security</u>](https://help.splunk.com/en/splunk-enterprise-security-8/troubleshoot/8.8/troubleshooting/troubleshoot-script-errors-in-splunk-enterprise-security)",
-        "updatedTime": "2026-12-14T23:01:10.585203Z",
+        "updatedTime": "2026-12-16T13:58:46.306124Z",
         "videoLink": null,
         "appType": "app",
         "scheduleRelease": null,
@@ -1822,7 +1812,7 @@
   "query": {
     "id": "263"
   },
-  "buildId": "2uqWW3n_mKNQ9lHgijZVU",
+  "buildId": "Y7gxkrLKBhw41g1ibw6mE",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,

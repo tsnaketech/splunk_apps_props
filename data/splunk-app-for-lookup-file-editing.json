@@ -83,8 +83,8 @@
         "product": "splunk",
         "productCompatibility": "splunk",
         "productTypes": [
-          "cloud",
-          "enterprise"
+          "enterprise",
+          "cloud"
         ],
         "public": null,
         "ranking": [
@@ -109,8 +109,8 @@
           "cloudCompatible": true,
           "content": [],
           "fipsCompatibility": false,
-          "filename": "splunk-app-for-lookup-file-editing_408.tgz",
-          "id": 123550,
+          "filename": "splunk-app-for-lookup-file-editing_409.tgz",
+          "id": 126314,
           "installMethodDistributed": "appmgmt_phase",
           "installMethodSingle": "simple",
           "manifest": {
@@ -120,7 +120,7 @@
               "id": {
                 "group": null,
                 "name": "lookup_editor",
-                "version": "4.0.8"
+                "version": "4.0.9"
               },
               "author": [
                 {
@@ -161,10 +161,10 @@
             "supportedDeployments": "*",
             "targetWorkloads": "_search_heads"
           },
-          "md5": "8eea70cc36700abecadeaeb0b3b7b0ec",
+          "md5": "564395dd733289a51c31714f718fc765",
           "minProductVersionStr": null,
-          "name": "4.0.8",
-          "path": "https://splunkbase.splunk.com/app/1724/release/4.0.8/download/",
+          "name": "4.0.9",
+          "path": "https://splunkbase.splunk.com/app/1724/release/4.0.9/download/",
           "platform": "independent",
           "productTypes": [
             "enterprise",
@@ -172,10 +172,10 @@
           ],
           "public": null,
           "publicEverTrue": false,
-          "publishedDatetime": "2026-08-13T08:37:01.494362Z",
+          "publishedDatetime": "2026-12-10T12:06:35.585244Z",
           "releaseNotes": "<p><a href=\"https://help.splunk.com/en/splunk-cloud-platform/manage-knowledge-objects/splunk-app-for-lookup-file-editing/4.0/release-notes/whats-new-in-the-splunk-app-for-lookup-file-editing#ariaid-title2\">[https://help.splunk.com/en/splunk-cloud-platform/manage-knowledge-objects/splunk-app-for-lookup-file-editing/4.0/release-notes/whats-new-in-the-splunk-app-for-lookup-file-editing#ariaid-title2](https://help.splunk.com/en/splunk-cloud-platform/manage-knowledge-objects/splunk-app-for-lookup-file-editing/4.0/release-notes/whats-new-in-the-splunk-app-for-lookup-file-editing#ariaid-title2)</a></p>",
-          "sha256": "7d938a151f67be33d5d63c2e79faf195dfca71aa266580172e7dd8a81b476b76",
-          "size": 5939920,
+          "sha256": "babdf6f183c34dba9e3e845997fed9311dc32ef76c048d6a1b74e3b5981a0708",
+          "size": 5971703,
           "tagsSourcetypes": {
             "__no_tag__": [
               "lookup_editor_rest_handler",
@@ -237,11 +237,6 @@
               "id": 111,
               "status": "live",
               "versionString": "9.3"
-            },
-            {
-              "id": 110,
-              "status": "live",
-              "versionString": "9.2"
             }
           ],
           "splCompatibility": "SPL1",
@@ -697,13 +692,13 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "splunk-app-for-lookup-file-editing_406.tgz",
             "id": 39455,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -758,8 +753,7 @@
             "path": "https://splunkbase.splunk.com/app/1724/release/4.0.6/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -837,13 +831,13 @@
             "cimVersions": [
               17
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "splunk-app-for-lookup-file-editing_405.tgz",
             "id": 36523,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -898,8 +892,7 @@
             "path": "https://splunkbase.splunk.com/app/1724/release/4.0.5/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -952,13 +945,13 @@
             "cimVersions": [
               17
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "splunk-app-for-lookup-file-editing_404.tgz",
             "id": 33888,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -1013,8 +1006,7 @@
             "path": "https://splunkbase.splunk.com/app/1724/release/4.0.4/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1062,13 +1054,13 @@
             "cimVersions": [
               17
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "splunk-app-for-lookup-file-editing_402.tgz",
             "id": 30929,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "a8d1eb6de00fdd37a94ee4ff1ff19234",
             "minProductVersionStr": null,
@@ -1076,8 +1068,7 @@
             "path": "https://splunkbase.splunk.com/app/1724/release/4.0.2/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1130,13 +1121,13 @@
             "cimVersions": [
               17
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "splunk-app-for-lookup-file-editing_401.tgz",
             "id": 29606,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -1191,8 +1182,7 @@
             "path": "https://splunkbase.splunk.com/app/1724/release/4.0.1/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1241,13 +1231,13 @@
             "actions": [],
             "cimCompatibility": [],
             "cimVersions": [],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "splunk-app-for-lookup-file-editing_360.tgz",
             "id": 25748,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "e26491d2a75ff277a3756be335337e25",
             "minProductVersionStr": null,
@@ -1255,8 +1245,7 @@
             "path": "https://splunkbase.splunk.com/app/1724/release/3.6.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -4732,7 +4721,7 @@
         "support": "splunk",
         "title": "Splunk App for Lookup File Editing",
         "troubleshooting": "",
-        "updatedTime": "2026-12-13T19:00:17.712270Z",
+        "updatedTime": "2026-12-16T16:06:43.316509Z",
         "videoLink": null,
         "appType": "app",
         "scheduleRelease": null,
@@ -4754,7 +4743,7 @@
   "query": {
     "id": "1724"
   },
-  "buildId": "2uqWW3n_mKNQ9lHgijZVU",
+  "buildId": "Y7gxkrLKBhw41g1ibw6mE",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,

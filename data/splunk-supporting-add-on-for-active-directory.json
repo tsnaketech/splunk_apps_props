@@ -46,8 +46,8 @@
         "product": "splunk",
         "productCompatibility": "splunk",
         "productTypes": [
-          "cloud",
-          "enterprise"
+          "enterprise",
+          "cloud"
         ],
         "public": null,
         "ranking": [
@@ -305,13 +305,13 @@
             "actions": [],
             "cimCompatibility": [],
             "cimVersions": [],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "splunk-supporting-add-on-for-active-directory_311.tgz",
             "id": 35835,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "6af4b2e35c92c7f234b6e6c5360309f2",
             "minProductVersionStr": null,
@@ -319,8 +319,7 @@
             "path": "https://splunkbase.splunk.com/app/1151/release/3.1.1/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -470,7 +469,7 @@
         "support": "splunk",
         "title": "Splunk Supporting Add-on for Active Directory",
         "troubleshooting": "",
-        "updatedTime": "2026-12-01T13:01:01.234136Z",
+        "updatedTime": "2026-12-16T13:55:12.207692Z",
         "videoLink": null,
         "appType": "addon",
         "scheduleRelease": null,
@@ -492,7 +491,7 @@
   "query": {
     "id": "1151"
   },
-  "buildId": "2uqWW3n_mKNQ9lHgijZVU",
+  "buildId": "Y7gxkrLKBhw41g1ibw6mE",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,

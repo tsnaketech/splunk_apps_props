@@ -350,13 +350,13 @@
             "actions": [],
             "cimCompatibility": [],
             "cimVersions": [],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "mitre-framework-app-for-splunk_3150.tgz",
             "id": 43313,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "671da53dc15dd5f0ed7c46008fbe96cb",
             "minProductVersionStr": null,
@@ -364,8 +364,7 @@
             "path": "https://splunkbase.splunk.com/app/4617/release/3.15.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -839,13 +838,13 @@
             "actions": [],
             "cimCompatibility": [],
             "cimVersions": [],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "mitre-framework-app-for-splunk_3110.tgz",
             "id": 33287,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "ba3573ce7ea3ae0a174f6346182051cf",
             "minProductVersionStr": null,
@@ -853,8 +852,7 @@
             "path": "https://splunkbase.splunk.com/app/4617/release/3.11.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -3020,7 +3018,7 @@
         "support": "developer",
         "title": "MITRE Framework App for Splunk",
         "troubleshooting": "",
-        "updatedTime": "2026-08-11T13:57:40.740707Z",
+        "updatedTime": "2026-12-16T13:41:41.101163Z",
         "videoLink": null,
         "appType": "app",
         "scheduleRelease": null,
@@ -3042,7 +3040,7 @@
   "query": {
     "id": "4617"
   },
-  "buildId": "2uqWW3n_mKNQ9lHgijZVU",
+  "buildId": "Y7gxkrLKBhw41g1ibw6mE",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,

@@ -966,7 +966,7 @@
               19,
               17
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs",
               "alert_actions"
@@ -974,8 +974,8 @@
             "fipsCompatibility": false,
             "filename": "thehivecortex_421.spl",
             "id": 122314,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "dependencies": null,
               "incompatibleApps": null,
@@ -1041,8 +1041,7 @@
             "path": "https://splunkbase.splunk.com/app/5329/release/4.2.1/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1156,7 +1155,7 @@
               16,
               15
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs",
               "alert_actions"
@@ -1164,8 +1163,8 @@
             "fipsCompatibility": false,
             "filename": "thehivecortex_420.spl",
             "id": 122143,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "dependencies": null,
               "incompatibleApps": null,
@@ -1231,8 +1230,7 @@
             "path": "https://splunkbase.splunk.com/app/5329/release/4.2.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1332,7 +1330,7 @@
               17,
               16
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs",
               "alert_actions"
@@ -1340,8 +1338,8 @@
             "fipsCompatibility": false,
             "filename": "thehivecortex_410.spl",
             "id": 42013,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "dependencies": null,
               "incompatibleApps": null,
@@ -1407,8 +1405,7 @@
             "path": "https://splunkbase.splunk.com/app/5329/release/4.1.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1518,7 +1515,7 @@
               17,
               16
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs",
               "alert_actions"
@@ -1526,8 +1523,8 @@
             "fipsCompatibility": false,
             "filename": "thehivecortex_400.spl",
             "id": 41853,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "dependencies": null,
               "incompatibleApps": null,
@@ -1593,8 +1590,7 @@
             "path": "https://splunkbase.splunk.com/app/5329/release/4.0.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1700,7 +1696,7 @@
               16,
               15
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs",
               "alert_actions"
@@ -1708,8 +1704,8 @@
             "fipsCompatibility": false,
             "filename": "thehivecortex_390.tgz",
             "id": 39660,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "1.0.0",
               "info": {
@@ -1766,8 +1762,7 @@
             "path": "https://splunkbase.splunk.com/app/5329/release/3.9.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1968,7 +1963,7 @@
         "support": "developer",
         "title": "TheHive/Cortex",
         "troubleshooting": "You have a dedicated dashboard named \"Audit logs\" in order to check all logs.\nIf you enable the debug mode (only for troubleshooting purposes), you will be able to see all the information and especially errors.\n\nIf you need any assistance, you can contact me on the related Github: https://github.com/LetMeR00t/TA-thehive-cortex/issues",
-        "updatedTime": "2026-11-25T06:11:01.029605Z",
+        "updatedTime": "2026-12-16T13:34:25.647162Z",
         "videoLink": null,
         "appType": "app",
         "scheduleRelease": null,
@@ -1990,7 +1985,7 @@
   "query": {
     "id": "5329"
   },
-  "buildId": "2uqWW3n_mKNQ9lHgijZVU",
+  "buildId": "Y7gxkrLKBhw41g1ibw6mE",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,

@@ -316,15 +316,15 @@
             "actions": [],
             "cimCompatibility": [],
             "cimVersions": [],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "alert_actions"
             ],
             "fipsCompatibility": false,
             "filename": "threatquotient-app-for-splunk_320.spl",
             "id": 42986,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -387,8 +387,7 @@
             "path": "https://splunkbase.splunk.com/app/4418/release/3.2.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -436,15 +435,15 @@
             "actions": [],
             "cimCompatibility": [],
             "cimVersions": [],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "alert_actions"
             ],
             "fipsCompatibility": false,
             "filename": "threatquotient-app-for-splunk_310.tgz",
             "id": 40753,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "1.0.0",
               "info": {
@@ -501,8 +500,7 @@
             "path": "https://splunkbase.splunk.com/app/4418/release/3.1.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -550,15 +548,15 @@
             "actions": [],
             "cimCompatibility": [],
             "cimVersions": [],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "alert_actions"
             ],
             "fipsCompatibility": false,
             "filename": "threatquotient-app-for-splunk_302.tgz",
             "id": 38714,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "1.0.0",
               "info": {
@@ -615,8 +613,7 @@
             "path": "https://splunkbase.splunk.com/app/4418/release/3.0.2/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -669,15 +666,15 @@
             "actions": [],
             "cimCompatibility": [],
             "cimVersions": [],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "alert_actions"
             ],
             "fipsCompatibility": false,
             "filename": "threatquotient-app-for-splunk_301.tgz",
             "id": 37997,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "1.0.0",
               "info": {
@@ -734,8 +731,7 @@
             "path": "https://splunkbase.splunk.com/app/4418/release/3.0.1/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -778,15 +774,15 @@
             "actions": [],
             "cimCompatibility": [],
             "cimVersions": [],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "alert_actions"
             ],
             "fipsCompatibility": false,
             "filename": "threatquotient-app-for-splunk_300.tgz",
             "id": 36756,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "1.0.0",
               "info": {
@@ -843,8 +839,7 @@
             "path": "https://splunkbase.splunk.com/app/4418/release/3.0.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -2213,7 +2208,7 @@
         "support": "developer",
         "title": "ThreatQuotient App for Splunk",
         "troubleshooting": "",
-        "updatedTime": "2026-09-22T19:26:37.357514Z",
+        "updatedTime": "2026-12-16T13:42:44.691070Z",
         "videoLink": null,
         "appType": "app",
         "scheduleRelease": null,
@@ -2235,7 +2230,7 @@
   "query": {
     "id": "4418"
   },
-  "buildId": "2uqWW3n_mKNQ9lHgijZVU",
+  "buildId": "Y7gxkrLKBhw41g1ibw6mE",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,

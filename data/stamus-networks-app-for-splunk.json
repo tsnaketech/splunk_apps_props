@@ -925,13 +925,13 @@
               19,
               17
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "stamus-networks-app-for-splunk_104.tgz",
             "id": 35799,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -999,8 +999,7 @@
             "path": "https://splunkbase.splunk.com/app/5262/release/1.0.4/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -4255,7 +4254,7 @@
         "support": "developer",
         "title": "Stamus Networks App for Splunk",
         "troubleshooting": "",
-        "updatedTime": "2026-11-19T16:41:07.836834Z",
+        "updatedTime": "2026-12-16T13:34:23.034212Z",
         "videoLink": null,
         "appType": "app",
         "scheduleRelease": null,
@@ -4277,7 +4276,7 @@
   "query": {
     "id": "5262"
   },
-  "buildId": "2uqWW3n_mKNQ9lHgijZVU",
+  "buildId": "Y7gxkrLKBhw41g1ibw6mE",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,

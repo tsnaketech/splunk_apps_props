@@ -406,15 +406,15 @@
             "actions": [],
             "cimCompatibility": [],
             "cimVersions": [],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs"
             ],
             "fipsCompatibility": false,
             "filename": "add-on-for-encryption-and-encoding_244.tar.gz",
             "id": 123713,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -477,8 +477,7 @@
             "path": "https://splunkbase.splunk.com/app/5062/release/2.4.4/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -565,15 +564,15 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs"
             ],
             "fipsCompatibility": false,
             "filename": "add-on-for-encryption-and-encoding_243.tgz",
             "id": 39633,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -636,8 +635,7 @@
             "path": "https://splunkbase.splunk.com/app/5062/release/2.4.3/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -807,7 +805,7 @@
         "support": "not_supported",
         "title": "Add-On for Encryption and Encoding",
         "troubleshooting": "## Command Failures\n\nThe crypt and hash commands implement a fail-secure design. If a cryptographic operation fails on a single field or event, the entire search terminates rather than returning partial results. This is intentional behavior to prevent incomplete cryptographic output from being misinterpreted.\n\nWhen a search using crypt or hash fails:\n\n- Review the search job inspector to identify the specific event or field that caused the failure\n- Verify that all events being processed contain the expected field structure\n- Check that field values are in the expected format for the requested operation\n\n## Key and Salt Configuration Issues\n\nCryptographic operations reference keys and salts by name. If a specified key or salt does not exist or is not accessible to the user:\n\n- Verify that the key or salt name used in the search command exactly matches a configuration created through the Key and Salt Management interface\n- Check that the key or salt has been assigned to the user's role or username\n- Review the Key and Salt Management dashboard to confirm the configuration exists\n\n## RSA Private Key Decryption\n\nFor RSA operations using encrypted private keys:\n\n- Ensure the decryption password configured in the Key and Salt Management interface matches the password used to encrypt the private key\n- Verify that the encryption algorithm used for the private key (AES-256-CBC, DES-CBC, or DES-EDE3-CBC) is correctly specified in the configuration\n- Test the key configuration by attempting a decryption operation on known encrypted data\n\n## Role-Based Access Problems\n\nIf users receive permission errors when attempting encryption or decryption:\n\n- Confirm that the user has been assigned to the appropriate role (role_can_encrypt for encryption, role_can_decrypt for decryption)\n- Check role inheritance if users are members of multiple roles\n- Verify that the role assignments have been saved and that Splunk has been refreshed if changes were made recently\n\n## AES Initialization Vector Configuration\n\nAES operations require proper initialization vector (IV) configuration. If AES operations fail:\n\n- Verify that the ivfield and ivextract parameters are not used simultaneously in the same command, as they are mutually exclusive\n- Ensure that the IV source (field or extraction pattern) contains valid initialization vector data in the expected format\n- Check that the IV length matches the AES key size requirements\n\n## Python Version Compatibility\n\nThe add-on requires Python 3.9 or Python 3.13. If commands fail to execute:\n\n- Verify the Python version available in the Splunk environment by checking `$SPLUNK_HOME/bin/splunk cmd python3 --version`\n- Confirm that the required Python version is installed and accessible to Splunk processes\n- Review splunkd.log for Python interpreter errors related to the custom commands",
-        "updatedTime": "2026-10-12T20:39:03.714142Z",
+        "updatedTime": "2026-12-16T13:36:30.165958Z",
         "videoLink": null,
         "appType": "addon",
         "scheduleRelease": null,
@@ -829,7 +827,7 @@
   "query": {
     "id": "5062"
   },
-  "buildId": "2uqWW3n_mKNQ9lHgijZVU",
+  "buildId": "Y7gxkrLKBhw41g1ibw6mE",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,

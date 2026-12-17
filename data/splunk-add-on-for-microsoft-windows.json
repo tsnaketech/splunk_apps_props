@@ -51,8 +51,8 @@
         "product": "splunk",
         "productCompatibility": "splunk",
         "productTypes": [
-          "cloud",
-          "enterprise"
+          "enterprise",
+          "cloud"
         ],
         "public": null,
         "ranking": [
@@ -3071,7 +3071,7 @@
         "support": "splunk",
         "title": "Splunk Add-on for Microsoft Windows",
         "troubleshooting": "Troubleshooting details are added [here](https://splunk.github.io/splunk-add-on-for-microsoft-windows/Troubleshoot/).",
-        "updatedTime": "2026-11-30T11:05:42.169010Z",
+        "updatedTime": "2026-12-16T13:58:12.811514Z",
         "videoLink": null,
         "appType": "addon",
         "scheduleRelease": null,
@@ -3093,7 +3093,7 @@
   "query": {
     "id": "742"
   },
-  "buildId": "2uqWW3n_mKNQ9lHgijZVU",
+  "buildId": "Y7gxkrLKBhw41g1ibw6mE",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,

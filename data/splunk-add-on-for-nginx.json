@@ -433,7 +433,7 @@
         "support": "splunk",
         "title": "Splunk Add-on for NGINX",
         "troubleshooting": "",
-        "updatedTime": "2026-09-10T14:28:59.220051Z",
+        "updatedTime": "2026-12-16T13:48:58.720326Z",
         "videoLink": null,
         "appType": "addon",
         "scheduleRelease": null,
@@ -455,7 +455,7 @@
   "query": {
     "id": "3258"
   },
-  "buildId": "2uqWW3n_mKNQ9lHgijZVU",
+  "buildId": "Y7gxkrLKBhw41g1ibw6mE",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,

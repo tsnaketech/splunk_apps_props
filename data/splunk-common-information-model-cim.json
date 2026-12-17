@@ -46,8 +46,8 @@
         "product": "splunk",
         "productCompatibility": "splunk",
         "productTypes": [
-          "cloud",
-          "enterprise"
+          "enterprise",
+          "cloud"
         ],
         "public": null,
         "ranking": [
@@ -1028,15 +1028,15 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs"
             ],
             "fipsCompatibility": false,
             "filename": "splunk-common-information-model-cim_640.tgz",
             "id": 41238,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -1100,8 +1100,7 @@
             "path": "https://splunkbase.splunk.com/app/1621/release/6.4.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1191,15 +1190,15 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs"
             ],
             "fipsCompatibility": false,
             "filename": "splunk-common-information-model-cim_630.tgz",
             "id": 40419,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -1263,8 +1262,7 @@
             "path": "https://splunkbase.splunk.com/app/1621/release/6.3.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1354,15 +1352,15 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs"
             ],
             "fipsCompatibility": false,
             "filename": "splunk-common-information-model-cim_620.tgz",
             "id": 39214,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -1426,8 +1424,7 @@
             "path": "https://splunkbase.splunk.com/app/1621/release/6.2.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1492,15 +1489,15 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs"
             ],
             "fipsCompatibility": false,
             "filename": "splunk-common-information-model-cim_610.tgz",
             "id": 37998,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -1564,8 +1561,7 @@
             "path": "https://splunkbase.splunk.com/app/1621/release/6.1.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1630,15 +1626,15 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs"
             ],
             "fipsCompatibility": false,
             "filename": "splunk-common-information-model-cim_604.tgz",
             "id": 37605,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -1702,8 +1698,7 @@
             "path": "https://splunkbase.splunk.com/app/1621/release/6.0.4/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1763,15 +1758,15 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs"
             ],
             "fipsCompatibility": false,
             "filename": "splunk-common-information-model-cim_603.tgz",
             "id": 37009,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -1835,8 +1830,7 @@
             "path": "https://splunkbase.splunk.com/app/1621/release/6.0.3/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -1896,15 +1890,15 @@
             "cimVersions": [
               17
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs"
             ],
             "fipsCompatibility": false,
             "filename": "splunk-common-information-model-cim_533.tgz",
             "id": 36623,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -1968,8 +1962,7 @@
             "path": "https://splunkbase.splunk.com/app/1621/release/5.3.3/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -2029,15 +2022,15 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs"
             ],
             "fipsCompatibility": false,
             "filename": "splunk-common-information-model-cim_602.tgz",
             "id": 36297,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -2101,8 +2094,7 @@
             "path": "https://splunkbase.splunk.com/app/1621/release/6.0.2/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -2162,15 +2154,15 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs"
             ],
             "fipsCompatibility": false,
             "filename": "splunk-common-information-model-cim_601.tgz",
             "id": 35670,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "schemaVersion": "2.0.0",
               "info": {
@@ -2234,8 +2226,7 @@
             "path": "https://splunkbase.splunk.com/app/1621/release/6.0.1/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -2295,15 +2286,15 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [
               "inputs"
             ],
             "fipsCompatibility": false,
             "filename": "splunk-common-information-model-cim_600.tgz",
             "id": 35282,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": null,
             "md5": "22e6125c3e70de29bea306352e5fc294",
             "minProductVersionStr": null,
@@ -2311,8 +2302,7 @@
             "path": "https://splunkbase.splunk.com/app/1621/release/6.0.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -4318,7 +4308,7 @@
         "support": "splunk",
         "title": "Splunk Common Information Model (CIM)",
         "troubleshooting": "",
-        "updatedTime": "2026-12-14T22:48:11.746181Z",
+        "updatedTime": "2026-12-16T13:54:21.176496Z",
         "videoLink": null,
         "appType": "addon",
         "scheduleRelease": null,
@@ -4340,7 +4330,7 @@
   "query": {
     "id": "1621"
   },
-  "buildId": "2uqWW3n_mKNQ9lHgijZVU",
+  "buildId": "Y7gxkrLKBhw41g1ibw6mE",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,

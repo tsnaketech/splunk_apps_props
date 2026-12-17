@@ -51,8 +51,8 @@
         "product": "splunk",
         "productCompatibility": "splunk",
         "productTypes": [
-          "cloud",
-          "enterprise"
+          "enterprise",
+          "cloud"
         ],
         "public": null,
         "ranking": [
@@ -1628,13 +1628,13 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "splunk-add-on-for-unix-and-linux_1032.spl",
             "id": 123055,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "dependencies": null,
               "incompatibleApps": null,
@@ -1707,8 +1707,7 @@
             "path": "https://splunkbase.splunk.com/app/833/release/10.3.2/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -2015,13 +2014,13 @@
             "cimVersions": [
               19
             ],
-            "cloudCompatible": true,
+            "cloudCompatible": false,
             "content": [],
             "fipsCompatibility": false,
             "filename": "splunk-add-on-for-unix-and-linux_1020.tgz",
             "id": 39948,
-            "installMethodDistributed": "appmgmt_phase",
-            "installMethodSingle": "simple",
+            "installMethodDistributed": "rejected",
+            "installMethodSingle": "rejected",
             "manifest": {
               "dependencies": null,
               "incompatibleApps": null,
@@ -2094,8 +2093,7 @@
             "path": "https://splunkbase.splunk.com/app/833/release/10.2.0/download/",
             "platform": "independent",
             "productTypes": [
-              "enterprise",
-              "cloud"
+              "enterprise"
             ],
             "public": null,
             "publicEverTrue": false,
@@ -2403,7 +2401,7 @@
         "support": "splunk",
         "title": "Splunk Add-on for Unix and Linux",
         "troubleshooting": "",
-        "updatedTime": "2026-12-14T11:29:55.116300Z",
+        "updatedTime": "2026-12-16T13:55:15.053561Z",
         "videoLink": null,
         "appType": "addon",
         "scheduleRelease": null,
@@ -2425,7 +2423,7 @@
   "query": {
     "id": "833"
   },
-  "buildId": "2uqWW3n_mKNQ9lHgijZVU",
+  "buildId": "Y7gxkrLKBhw41g1ibw6mE",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,
