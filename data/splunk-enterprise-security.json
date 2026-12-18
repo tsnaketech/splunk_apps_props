@@ -1790,7 +1790,7 @@
         "support": "premium",
         "title": "Splunk Enterprise Security",
         "troubleshooting": "Notice for CMP customers upgrading to Splunk Enterprise Security 8.8: ES 8.8 applies a default 90-day retention policy to closed investigations that have not been updated for more than 90 days. When the policy runs, those investigations are archived and removed from the Analyst Queue. To retain investigations longer than 90 days, review and change the investigation retention settings before upgrading. Archived investigations are stored in the kvcollection_retention_archive index and are subject to that index's retention settings. See Upgrade Splunk Enterprise Security for details, including how to restore archived investigations.\n\n[<u>https://help.splunk.com/en/splunk-enterprise-security-8/troubleshoot/8.8/troubleshooting/troubleshoot-script-errors-in-splunk-enterprise-security</u>](https://help.splunk.com/en/splunk-enterprise-security-8/troubleshoot/8.8/troubleshooting/troubleshoot-script-errors-in-splunk-enterprise-security)",
-        "updatedTime": "2026-12-16T13:58:46.306124Z",
+        "updatedTime": "2026-12-17T23:34:28.242605Z",
         "videoLink": null,
         "appType": "app",
         "scheduleRelease": null,
@@ -1812,7 +1812,7 @@
   "query": {
     "id": "263"
   },
-  "buildId": "Y7gxkrLKBhw41g1ibw6mE",
+  "buildId": "zqaR-6wIvIVbteyG2BDVu",
   "assetPrefix": "https://cdn.splunkbase.splunk.com",
   "isFallback": false,
   "isExperimentalCompile": false,
