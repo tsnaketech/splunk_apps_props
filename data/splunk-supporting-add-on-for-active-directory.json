@@ -26,7 +26,7 @@
         },
         "description": "This app (also known as SA-ldapsearch) provides support functions to the Content Pack for Windows Dashboards and Reports (https://docs.splunk.com/Documentation/CPWindowsDash/latest/CP/About), Content Pack for Microsoft Exchange (https://docs.splunk.com/Documentation/CPExchange/latest/CP/About) that enable you to extract information from an Active Directory database. For instance, you can search Active Directory for records, presenting the records as events, or augment existing events with information from Active Directory based on information within the events.",
         "documentation": "To learn about the Splunk Supporting Add-on for Active Directory, see the official documentation here on [docs.splunk.com](http://docs.splunk.com/Documentation/SA-LdapSearch/latest).\n\nFor information on what has been fixed as well as known issues, see the [release notes](http://docs.splunk.com/Documentation/SA-LdapSearch/latest/User/ReleaseNotes).",
-        "downloadCount": 182449,
+        "downloadCount": 182470,
         "icon": "https://cdn.splunkbase.splunk.com/media/public/icons/329ce1ca-7eea-11f1-9916-5ac430f44672.png",
         "inquiryButtonText": "",
         "inquiryUrl": null,
@@ -94,6 +94,11 @@
             ]
           },
           "versionCompatibility": [
+            {
+              "id": 146,
+              "status": "live",
+              "versionString": "10.9"
+            },
             {
               "id": 138,
               "status": "live",
@@ -169,6 +174,11 @@
             },
             "versionCompatibility": [
               {
+                "id": 146,
+                "status": "live",
+                "versionString": "10.9"
+              },
+              {
                 "id": 138,
                 "status": "live",
                 "versionString": "10.8"
@@ -241,6 +251,11 @@
               ]
             },
             "versionCompatibility": [
+              {
+                "id": 146,
+                "status": "live",
+                "versionString": "10.9"
+              },
               {
                 "id": 138,
                 "status": "live",
@@ -333,6 +348,11 @@
               ]
             },
             "versionCompatibility": [
+              {
+                "id": 146,
+                "status": "live",
+                "versionString": "10.9"
+              },
               {
                 "id": 138,
                 "status": "live",

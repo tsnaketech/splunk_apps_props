@@ -58,7 +58,7 @@
           }
         ],
         "rating": {
-          "count": 235,
+          "count": 236,
           "average": 4
         },
         "release": {
@@ -130,6 +130,11 @@
             ]
           },
           "versionCompatibility": [
+            {
+              "id": 146,
+              "status": "live",
+              "versionString": "10.9"
+            },
             {
               "id": 138,
               "status": "live",
@@ -236,6 +241,11 @@
             },
             "versionCompatibility": [
               {
+                "id": 146,
+                "status": "live",
+                "versionString": "10.9"
+              },
+              {
                 "id": 138,
                 "status": "live",
                 "versionString": "10.8"
@@ -339,6 +349,11 @@
               ]
             },
             "versionCompatibility": [
+              {
+                "id": 146,
+                "status": "live",
+                "versionString": "10.9"
+              },
               {
                 "id": 138,
                 "status": "live",
@@ -448,6 +463,11 @@
               ]
             },
             "versionCompatibility": [
+              {
+                "id": 146,
+                "status": "live",
+                "versionString": "10.9"
+              },
               {
                 "id": 138,
                 "status": "live",
@@ -760,6 +780,11 @@
               ]
             },
             "versionCompatibility": [
+              {
+                "id": 146,
+                "status": "live",
+                "versionString": "10.9"
+              },
               {
                 "id": 138,
                 "status": "live",
@@ -1520,261 +1545,6 @@
             "splCompatibility": "SPL1",
             "bundleSha256": null,
             "bundleFilename": null
-          },
-          {
-            "actions": [],
-            "cimCompatibility": [
-              "6.x"
-            ],
-            "cimVersions": [
-              19
-            ],
-            "cloudCompatible": false,
-            "content": [],
-            "fipsCompatibility": false,
-            "filename": "splunk-enterprise-security_810.spl",
-            "id": 38022,
-            "installMethodDistributed": "rejected",
-            "installMethodSingle": "rejected",
-            "manifest": null,
-            "md5": "087ccf04a19795c144696f3134bf8c10",
-            "minProductVersionStr": null,
-            "name": "8.1.0",
-            "path": "https://splunkbase.splunk.com/app/263/release/8.1.0/download/",
-            "platform": "independent",
-            "productTypes": [
-              "enterprise"
-            ],
-            "public": null,
-            "publicEverTrue": false,
-            "publishedDatetime": "2025-06-10T09:58:26.675905Z",
-            "releaseNotes": "https://docs.splunk.com/Documentation/ES/8.1.0/RN/NewFeatures",
-            "sha256": "37083026a3f59a9eff5c593dab9b4e111e173d3afab8919a61713c9d4c60c501",
-            "size": 696513469,
-            "tagsSourcetypes": {},
-            "versionCompatibility": [
-              {
-                "id": 115,
-                "status": "live",
-                "versionString": "9.4"
-              },
-              {
-                "id": 111,
-                "status": "live",
-                "versionString": "9.3"
-              }
-            ],
-            "splCompatibility": "SPL1",
-            "bundleSha256": null,
-            "bundleFilename": null
-          },
-          {
-            "actions": [],
-            "cimCompatibility": [
-              "6.x"
-            ],
-            "cimVersions": [
-              19
-            ],
-            "cloudCompatible": false,
-            "content": [],
-            "fipsCompatibility": false,
-            "filename": "splunk-enterprise-security_8040.spl",
-            "id": 37594,
-            "installMethodDistributed": "rejected",
-            "installMethodSingle": "rejected",
-            "manifest": null,
-            "md5": "333e177ca9af9e1172345f3770744ff2",
-            "minProductVersionStr": null,
-            "name": "8.0.40",
-            "path": "https://splunkbase.splunk.com/app/263/release/8.0.40/download/",
-            "platform": "independent",
-            "productTypes": [
-              "enterprise"
-            ],
-            "public": null,
-            "publicEverTrue": false,
-            "publishedDatetime": "2025-04-28T10:50:41.200087Z",
-            "releaseNotes": "https://docs.splunk.com/Documentation/ES/8.0.40/RN/NewFeatures",
-            "sha256": "2041c69a0752a5bb794ba9d164ef6613403752f0208cbfa50b8686021a395783",
-            "size": 709922728,
-            "tagsSourcetypes": {},
-            "versionCompatibility": [
-              {
-                "id": 115,
-                "status": "live",
-                "versionString": "9.4"
-              },
-              {
-                "id": 111,
-                "status": "live",
-                "versionString": "9.3"
-              },
-              {
-                "id": 110,
-                "status": "live",
-                "versionString": "9.2"
-              }
-            ],
-            "splCompatibility": "SPL1",
-            "bundleSha256": null,
-            "bundleFilename": null
-          },
-          {
-            "actions": [],
-            "cimCompatibility": [
-              "6.x"
-            ],
-            "cimVersions": [
-              19
-            ],
-            "cloudCompatible": false,
-            "content": [],
-            "fipsCompatibility": false,
-            "filename": "splunk-enterprise-security_8031.spl",
-            "id": 37500,
-            "installMethodDistributed": "rejected",
-            "installMethodSingle": "rejected",
-            "manifest": null,
-            "md5": "7d0a8ce11b604485a07aad4f129d0eab",
-            "minProductVersionStr": null,
-            "name": "8.0.31",
-            "path": "https://splunkbase.splunk.com/app/263/release/8.0.31/download/",
-            "platform": "independent",
-            "productTypes": [
-              "enterprise"
-            ],
-            "public": null,
-            "publicEverTrue": false,
-            "publishedDatetime": "2025-04-17T11:51:07.850308Z",
-            "releaseNotes": "https://docs.splunk.com/Documentation/ES/8.0.31/RN/NewFeatures",
-            "sha256": "7000b1f85620726aa070609904a342ffc503c156153bba9054e2fd550c374624",
-            "size": 695823192,
-            "tagsSourcetypes": {},
-            "versionCompatibility": [
-              {
-                "id": 115,
-                "status": "live",
-                "versionString": "9.4"
-              },
-              {
-                "id": 111,
-                "status": "live",
-                "versionString": "9.3"
-              },
-              {
-                "id": 110,
-                "status": "live",
-                "versionString": "9.2"
-              }
-            ],
-            "splCompatibility": "SPL1",
-            "bundleSha256": null,
-            "bundleFilename": null
-          },
-          {
-            "actions": [],
-            "cimCompatibility": [
-              "6.x"
-            ],
-            "cimVersions": [
-              19
-            ],
-            "cloudCompatible": false,
-            "content": [],
-            "fipsCompatibility": false,
-            "filename": "splunk-enterprise-security_803.spl",
-            "id": 37093,
-            "installMethodDistributed": "rejected",
-            "installMethodSingle": "rejected",
-            "manifest": null,
-            "md5": "0f791e25a33e32eb7a43d20dee943d2a",
-            "minProductVersionStr": null,
-            "name": "8.0.3",
-            "path": "https://splunkbase.splunk.com/app/263/release/8.0.3/download/",
-            "platform": "independent",
-            "productTypes": [
-              "enterprise"
-            ],
-            "public": null,
-            "publicEverTrue": false,
-            "publishedDatetime": "2025-03-24T22:16:46.559677Z",
-            "releaseNotes": "https://docs.splunk.com/Documentation/ES/8.0.3/RN/NewFeatures",
-            "sha256": "d92dd433048585d138be4c480153949ba664a623bef2e93a77f4493b80f74f1d",
-            "size": 695585706,
-            "tagsSourcetypes": {},
-            "versionCompatibility": [
-              {
-                "id": 115,
-                "status": "live",
-                "versionString": "9.4"
-              },
-              {
-                "id": 111,
-                "status": "live",
-                "versionString": "9.3"
-              },
-              {
-                "id": 110,
-                "status": "live",
-                "versionString": "9.2"
-              }
-            ],
-            "splCompatibility": "SPL1",
-            "bundleSha256": null,
-            "bundleFilename": null
-          },
-          {
-            "actions": [],
-            "cimCompatibility": [
-              "6.x"
-            ],
-            "cimVersions": [
-              19
-            ],
-            "cloudCompatible": false,
-            "content": [],
-            "fipsCompatibility": false,
-            "filename": "splunk-enterprise-security_802.spl",
-            "id": 36251,
-            "installMethodDistributed": "rejected",
-            "installMethodSingle": "rejected",
-            "manifest": null,
-            "md5": "9dd96c61f508c67d1fafb7f19632e10d",
-            "minProductVersionStr": null,
-            "name": "8.0.2",
-            "path": "https://splunkbase.splunk.com/app/263/release/8.0.2/download/",
-            "platform": "independent",
-            "productTypes": [
-              "enterprise"
-            ],
-            "public": null,
-            "publicEverTrue": false,
-            "publishedDatetime": "2025-01-22T22:33:53.368810Z",
-            "releaseNotes": "https://docs.splunk.com/Documentation/ES/8.0.2/RN/NewFeatures",
-            "sha256": "4f996b12b7ff9ed8d27aebb8b0646864e06bca869b3e04472ff9a91dddeab5fe",
-            "size": 695347741,
-            "tagsSourcetypes": {},
-            "versionCompatibility": [
-              {
-                "id": 115,
-                "status": "live",
-                "versionString": "9.4"
-              },
-              {
-                "id": 111,
-                "status": "live",
-                "versionString": "9.3"
-              },
-              {
-                "id": 110,
-                "status": "live",
-                "versionString": "9.2"
-              }
-            ],
-            "splCompatibility": "SPL1",
-            "bundleSha256": null,
-            "bundleFilename": null
           }
         ],
         "repoName": "",
@@ -1790,7 +1560,7 @@
         "support": "premium",
         "title": "Splunk Enterprise Security",
         "troubleshooting": "Notice for CMP customers upgrading to Splunk Enterprise Security 8.8: ES 8.8 applies a default 90-day retention policy to closed investigations that have not been updated for more than 90 days. When the policy runs, those investigations are archived and removed from the Analyst Queue. To retain investigations longer than 90 days, review and change the investigation retention settings before upgrading. Archived investigations are stored in the kvcollection_retention_archive index and are subject to that index's retention settings. See Upgrade Splunk Enterprise Security for details, including how to restore archived investigations.\n\n[<u>https://help.splunk.com/en/splunk-enterprise-security-8/troubleshoot/8.8/troubleshooting/troubleshoot-script-errors-in-splunk-enterprise-security</u>](https://help.splunk.com/en/splunk-enterprise-security-8/troubleshoot/8.8/troubleshooting/troubleshoot-script-errors-in-splunk-enterprise-security)",
-        "updatedTime": "2026-12-17T23:34:28.242605Z",
+        "updatedTime": "2026-12-18T22:57:48.304851Z",
         "videoLink": null,
         "appType": "app",
         "scheduleRelease": null,
